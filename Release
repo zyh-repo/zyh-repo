@@ -7,14 +7,14 @@ Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: ZYH 的个人自用越狱源
  收录自用插件与工具，按需发布。
-Date: Mon, 07 Dec 2026 01:39:39 +0000
+Date: Tue, 08 Dec 2026 06:37:33 +0000
 MD5Sum:
- c0feb27b5004dab1ef918ba7d97c6235 4265 Packages
- 5f071eb3415c937fcbfef7a6901fede7 1921 Packages.bz2
- 89ab4bc8f64c774a4b2786c0933c1015 1677 Packages.gz
- d1842653c4b60b688b28c714ee066ef7 1584 Packages.xz
+ e762642149a75505246d319151c40761 4265 Packages
+ f620e3f196d45b7993ddf42f0d7998fb 1909 Packages.bz2
+ 6af4570b15c31e1ad8a527f628494a57 1675 Packages.gz
+ 7d0b7f97ae516ad0b1640ac090eda0da 1584 Packages.xz
 SHA256:
- 6b5001b59c5aedfe0a29a4105d93267f38fc0d53ff2627a24ca287648cd8f2d4 4265 Packages
- b2a08b272bd56ac01e61af74029a0e06170fb7dacff9cb14ccd95a1885c35eaa 1921 Packages.bz2
- 3dd4560ac25bdb3bbb6fed2e7acb7da732788a27759287a60a1c68bfc808225d 1677 Packages.gz
- 9cba338629f15da33502bac3576d253eefaaee47918a45554249132feadf9e8d 1584 Packages.xz
+ 63f0b10c9ebdec66cea843d2e05672d6ed58f58fe6004e83470f956ec68c2873 4265 Packages
+ 0e6b48d2917240f1c1ad9d075f2e339e1cccd7ec02b28166b632537c726d8ead 1909 Packages.bz2
+ 0bd4e85ef6df51230f043df873d726cdca7c8b3644d5d3b8b81a5e715a48449d 1675 Packages.gz
+ a87950b2d5e4c5cca7ea4441921badebd6c6a3e89ddb89581ce19b60b8f215b7 1584 Packages.xz
