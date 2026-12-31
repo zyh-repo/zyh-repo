@@ -1,6 +1,6 @@
 Package: com.xybp888.callassist17.roothide
 Name: 电话助手iOS17-正式版(Roothide)
-Version: 2.9.6
+Version: 2.9.7
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Priority: optional
@@ -12,10 +12,10 @@ Replaces:
 Homepage: https://apt.htv123.com/
 dev: xybp888
 Depiction: https://zyh-repo.github.io/zyh-repo/#com.xybp888.callassist17.roothide
-Filename: debs/com.xybp888.callassist17.roothide_2.9.6_iphoneos-arm64e.deb
-Size: 3594148
-MD5sum: 017ab4943d49a51d0e3934c429317aff
-SHA256: daac34a5de98db1f6631abf25ac864b335d01e1efd912a3bda51fe7b775c333a
+Filename: debs/com.xybp888.callassist17.roothide_2.9.7_iphoneos-arm64e.deb
+Size: 3310540
+MD5sum: 359552f9fbe8a5524474b5ccc5d6e3c2
+SHA256: aae7806358b125bb38b1c3a760412db02e70510a9c24eaf143d85abf5e9e64f3
 Description: 电话助手授权版本,通话录音,通话记录合并,T9双卡选卡拨号键盘,短信双卡选卡,来去电归属地,黑名单,骚扰拦截,状态栏图标替换,时间格式修改,常用小功能等强大插件
 
 Package: com.xybp888.perfectdynamiclsland17.roothide
